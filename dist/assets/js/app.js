@@ -4,7 +4,7 @@
 var reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 var CONTACT={whatsapp:'8801790341967',email:'',phone:''}; /* fill in real values: whatsapp as digits with country code e.g. 8801XXXXXXXXX */
 var ARROW='<svg viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M5 3h6v6" stroke="#050408" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-var PATHS={"home": "/", "products": "/products/", "about": "/about/", "blog": "/blog/", "contact": "/contact/", "services": "/services/", "ai-automation": "/services/ai-automation/", "ai-avatar-video": "/services/ai-avatar-video/", "ai-commercial-ads": "/services/ai-commercial-ads/", "ai-search-visibility": "/services/ai-search-visibility/", "business-consultation": "/services/business-consultation/", "ai-voice-agent": "/services/ai-automation/ai-voice-agent/", "ai-chatbot": "/services/ai-automation/ai-chatbot/", "workflow-crm-automation": "/services/ai-automation/workflow-crm-automation/", "crm-lead-automation": "/services/ai-automation/crm-lead-automation/", "business-process-automation": "/services/ai-automation/business-process-automation/", "custom-ai-integrations": "/services/ai-automation/custom-ai-integrations/"};
+var PATHS={"home": "/", "products": "/products/", "about": "/about/", "blog": "/blog/", "contact": "/contact/", "services": "/services/", "ai-automation": "/services/ai-automation/", "ai-avatar-video": "/services/ai-avatar-video/", "ai-commercial-ads": "/services/ai-commercial-ads/", "ai-search-visibility": "/services/ai-search-visibility/", "business-consultation": "/remodelers/", "remodelers": "/remodelers/", "privacy-policy": "/privacy-policy/", "sms-terms": "/sms-terms/", "ai-voice-agent": "/services/ai-automation/ai-voice-agent/", "ai-chatbot": "/services/ai-automation/ai-chatbot/", "workflow-crm-automation": "/services/ai-automation/workflow-crm-automation/", "crm-lead-automation": "/services/ai-automation/crm-lead-automation/", "business-process-automation": "/services/ai-automation/business-process-automation/", "custom-ai-integrations": "/services/ai-automation/custom-ai-integrations/"};
 function U(slug){return PATHS[slug]||'/';}
 function $(s,r){return (r||document).querySelector(s);}
 function $$(s,r){return [].slice.call((r||document).querySelectorAll(s));}
@@ -23,7 +23,7 @@ var SERVICES=[
  {id:'avatar',slug:'ai-avatar-video',n:'02',t:'AI Avatar Video Production',s:'A presenter on screen, without a studio, a crew or an actor.',d:'A presenter on screen without a studio, camera or actor. We script, produce and edit AI avatar videos for ads, product explainers and social media, in the language your customers speak.',b:['Script and voice-over','Avatar presenter videos for ads','Short edits for Reels, Shorts and TikTok'],tags:['Avatar video','Voice-over','Social ads']},
  {id:'ads',slug:'ai-commercial-ads',n:'03',t:'AI-Generated Commercial Ads',s:'More ads to test, made fast and finished by a designer.',d:'Ad creatives made with AI at a pace normal production cannot match. We build concepts, generate visuals and motion, and prepare variants you can test on your ad platforms.',b:['Image and video ad creatives','Creative variants for testing','A consistent brand look across every ad'],tags:['Image ads','Video ads','Creative testing']},
  {id:'search',slug:'ai-search-visibility',n:'04',t:'AI-Era Search Visibility',s:'Get found on Google and recommended in AI answers.',d:'People now find businesses through Google and through AI answers. We combine SEO, GEO (generative engine optimisation) and AEO (answer engine optimisation) so your business shows up in both.',b:['Technical and on-page SEO','GEO: being cited by AI assistants','AEO: clear answers that answer engines can use'],tags:['SEO','GEO','AEO']},
- {id:'consult',slug:'business-consultation',n:'05',t:'360° Business Consultation',s:'A clear AI roadmap for your whole business.',d:'We look at your whole business, find where AI saves the most time and money, and give you a clear roadmap with priorities, tools and costs. Then we help you carry it out.',b:['AI readiness review across teams','A prioritised automation roadmap','Team training and rollout support'],tags:['Strategy','Roadmap','Training']}
+ {id:'consult',slug:'remodelers',n:'05',t:'Remodeler Booked Jobs Program',s:'Booked estimates for kitchen and bath remodelers.',d:'We run your Facebook and Instagram ads, follow up with every lead within minutes and book qualified homeowners on your calendar. $1,997 per month, ad budget included.',b:['Facebook and Instagram ads in your service area','A text and a call to every lead within 5 minutes','Qualified homeowners booked on your calendar'],tags:['Remodelers','Ads','Booking']}
 ];
 var PRODUCTS=[
  {id:'floxny',t:'Floxny',k:'Dental AI System',sub:'Workflow automation for dental practices',d:'Floxny brings 18 n8n modules together to automate routine work in a dental practice. In a demo, you can follow a workflow step by step and see where the front desk takes over.',stats:[['18','n8n modules'],['Live','floxny.com']],tags:['n8n','Dental','AI'],url:'https://floxny.com',link:'Visit floxny.com',flow:['Patient','AI reply','Booking','Reminder'],ic:IC.avatar},
@@ -64,10 +64,10 @@ var SVC_DETAIL={
   {t:'SEO for Google search',who:['Local and service businesses','Online shops and content sites','Companies with an old or messy website'],fmt:['Technical and on-page audit','Fixes and a content plan','Search Console tracking'],d:'We fix what holds your site back in Google: technical problems, page structure, content and local listings. Then we track the results in Search Console so you can see what changed.'},
   {t:'GEO: being cited by AI assistants',who:['Businesses customers research before buying','Brands that want to appear in AI answers'],fmt:['A review of how AI tools describe you','Better, clearer business information'],d:'GEO makes your business easier for AI assistants to understand and recommend. We check how AI tools describe you today, then improve the clarity and trust of your information.'},
   {t:'AEO: clear answers for answer engines',who:['Service businesses with common customer questions','Sites with FAQs and guides'],fmt:['Question-led page structure','FAQ and schema markup'],d:'AEO shapes your pages around the questions customers ask, so search engines and AI tools can take a direct, correct answer from them.'}]},
- consult:{short:'360° Consultation',label:'/ First stage of AI adoption',items:[
-  {t:'AI readiness audit',who:['Owners adding AI for the first time','Teams unsure where AI helps most'],fmt:['Team interviews and process review','Written findings you can share'],d:'We study how your business works, talk to your team and find where AI saves the most time and money. You get plain findings on what is worth doing first and what can wait.'},
-  {t:'AI strategy and roadmap',who:['Management teams planning the next 90 days','Companies with many ideas and no plan'],fmt:['A prioritised roadmap','Tools, costs and owners for every step'],d:'A simple plan with priorities, tools, costs and owners for each step, so you can decide what to build, in what order, and what it should pay back.'},
-  {t:'Team training and workshops',who:['Operations, marketing and support teams','Managers and department leads'],fmt:['Online or on-site sessions','Practical work on your own tasks'],d:'Hands-on sessions where your team learns to use AI on its own real tasks, so the change lasts after the workshop ends.'}]}
+ consult:{short:'For Remodelers',label:'/ US kitchen and bath remodelers',items:[
+  {t:'Ads in your service area',who:['Owners of kitchen and bath remodeling companies','Contractors who want more booked estimates'],fmt:['Facebook and Instagram ads shown to homeowners in your zip codes','Ad creative and copy made for your business'],d:'We run kitchen and bath remodel ads only in the zip codes you already serve, so the homeowners who see them are people you can actually work for.'},
+  {t:'Follow-up within 5 minutes',who:['Owners who are on job sites all day','Teams that lose leads to slow callbacks'],fmt:['A text and a call to every new lead','Day or night, so nobody goes cold'],d:'Leads come in while you are on a job. We answer each one within minutes, ask about the project and keep the conversation going until a call is booked.'},
+  {t:'Booked estimates on your calendar',who:['Owners who want to quote jobs, not chase leads','Companies with room to take on more work'],fmt:['Qualified homeowners with project details, budget and timeline','A weekly report: leads, booked estimates, cost per lead'],d:'You show up and quote the job. Every booked estimate lands on your calendar with what the homeowner wants, and you see every number each week.'}]}
 };
 
 /* ================= RENDER ================= */
@@ -144,12 +144,12 @@ var SVC_PAGE={
   cta:{"h": "Ready to be<br>found online?", "p": "Tell us your website and what you sell. We will tell you where to start.", "btn": "Book a free consultation"},
   steps:[["Audit", "We review your site, your listings and how AI tools describe you today."], ["Fix", "We fix the technical and on-page problems that hold your site back."], ["Structure", "We shape your pages, FAQs and markup so direct answers can be taken from them."], ["Track", "We follow the results in Search Console and report what changed."]],
   faq:[["What are SEO, GEO and AEO?", "SEO helps you rank in Google. GEO (generative engine optimisation) helps AI assistants understand and recommend you. AEO (answer engine optimisation) shapes your pages so direct answers can be taken from them."], ["Is ranking on Google still enough?", "Not on its own. Many people now get answers from AI assistants, so we work on both."], ["Can you guarantee rankings?", "No one can honestly guarantee rankings or AI citations. We fix what is in your control and show you the data."], ["How soon will I see results?", "It depends on your site and your market. We cannot promise dates, but we track progress in Search Console and show you what is changing."], ["Do you work with businesses outside Bangladesh?", "Yes. We work with businesses in Bangladesh and abroad."]]},
- consult:{hero:{"eb": "Toribo Agency · 360° Business Consultation", "h1": "A Clear AI Plan for Your Whole Business", "lead": "Toribo Agency looks at how your business runs today and finds where AI can save the most time and money. You get a written roadmap with priorities, tools and costs, so you know what to do first. If you want, we also help you carry it out.", "cta": "Book Your Consultation", "sec": "See How It Works", "scroll": "how"},ov:["A clear roadmap", "for AI"],lead:"Toribo Agency looks at how your business runs today and finds where AI can save the most time and money. You get a written roadmap with priorities, tools and costs, so you know what to do first. If you want, we also help you carry it out.",
-  ovx:{"side": "The first stage of AI adoption: know what to build before you spend on it.", "s": "Know where AI helps your business most, before you spend on it.", "d": "Many businesses want to use AI but do not know where to begin, so they try random tools and lose time. We look at your whole business, from sales and support to daily operations, and tell you plainly where AI pays off and where it does not.", "b": ["AI readiness review across your teams", "A prioritised roadmap with tools, costs and owners", "Team training and rollout support"], "btn": "Book your consultation"},
-  inc:{h:["Three ways", "we guide you"]},
-  cta:{"h": "Ready to plan<br>your AI journey?", "p": "Tell us about your business and what you want to improve. We will show you where AI can help first.", "btn": "Book a free consultation"},
-  steps:[["Review", "We talk to your team and review how work happens today."], ["Prioritise", "We find where AI saves the most time and money and rank the options."], ["Roadmap", "You get a written plan with tools, costs and owners for each step."], ["Roll out", "We train your team and help you carry the plan out."]],
-  faq:[["Who is this for?", "Owners adding AI for the first time, and management teams with many ideas and no plan."], ["What do I get at the end?", "Written findings and a prioritised roadmap with tools, costs and owners, so you can decide what to build and in what order."], ["Is this only for big companies?", "No. It works for small and growing businesses too. We scope the consultation to the size of your business."], ["How is it different from the AI Automation service?", "The consultation is the planning stage: it tells you what to build. AI Automation is the building stage. Many clients start with the consultation and then move on to the build."], ["Do you also build what you recommend?", "Yes. After the roadmap we can help you carry it out, from workflows to team training."]]}
+ consult:{hero:{"eb": "Toribo Agency · For Remodelers", "h1": "Remodeler Booked Jobs Program", "lead": "We run your Facebook and Instagram ads, answer every new lead within minutes and put qualified homeowners on your calendar.", "cta": "Book a 15-minute call", "sec": "See How It Works", "scroll": "how"},ov:["Booked estimates","for remodelers"],lead:"We run your Facebook and Instagram ads, answer every new lead within minutes and put qualified homeowners on your calendar.",
+  ovx:{"side": "One fixed monthly price, ad budget included.", "s": "Get more booked estimates every month.", "d": "We run kitchen and bath remodel ads in your area, follow up with every lead within minutes and book qualified homeowners on your calendar.", "b": ["Facebook and Instagram ads in your service area", "A text and a call to every lead within 5 minutes", "Qualified homeowners booked on your calendar"], "btn": "Book a 15-minute call"},
+  inc:{h:["What is","included"]},
+  cta:{"h": "Ready to fill<br>your calendar?", "p": "Book a 15-minute call.", "btn": "Book a 15-minute call"},
+  steps:[["Ads", "We run ads only in your area."], ["Follow-up", "We follow up within 5 minutes."], ["Estimates", "You get booked estimates."]],
+  faq:[["Do I need to sign a long contract?", "No. It is month to month."]]}
 };
 var SUB_IC={
  voice:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg>',
@@ -268,7 +268,7 @@ var SUB_PAGE={"voice": {"hero": {"h1": "AI Voice Agents That Answer Every Call",
    avatar:[['doc','Your brief'],['spark','Script written'],['mic','Voice-over'],['play','Avatar video'],['check','Video ready']],
    ads:[['doc','Your offer'],['spark','AI concepts'],['image','Image ads'],['play','Video ads'],['check','Ads ready']],
    search:[['globe','Your website'],['search','Audit'],['chart','Google SEO'],['spark','AI answers'],['check','Found online']],
-   consult:[['user','Your business'],['spark','AI review'],['list','Priorities'],['doc','Roadmap'],['check','Clear plan']],
+   consult:[['user','Homeowner'],['spark','Ad runs'],['chat','Lead texted'],['cal','Call booked'],['check','Job quoted']],
    voice:[['phone','Incoming call'],['mic','Agent answers'],['cal','Booking made'],['db','Saved to CRM'],['check','Call handled']],
    chatbot:[['chat','Customer message'],['spark','Bot replies'],['user','Details taken'],['bell','Team alerted'],['check','Reply sent']],
    workflow:[['doc','New form entry'],['gear','n8n workflow'],['db','CRM updated'],['mail','Email sent'],['check','Data synced']],
@@ -422,8 +422,8 @@ var SUB_PAGE={"voice": {"hero": {"h1": "AI Voice Agents That Answer Every Call",
   var wall='<div class="tilewall">'+ICONS.map(function(o){var one=o.map(tl).join('');return '<div class="tcol">'+one+one+'</div>';}).join('')+'</div>';
   ['chipsHome','chipsSvc','chipsProd','chipsBlog','chipsAbout','chipsContact'].concat(SERVICES.concat(SUBS).map(function(x){return 'chips-'+x.slug;})).forEach(function(id){var e=document.getElementById(id);if(e)e.innerHTML=wall;});
 })();
-var SVC_OPTS=['AI Automation','AI Avatar Video Production','AI Commercial Ads','SEO & AI Search Visibility','360\u00b0 Business Consultation','Help me choose'];
-var SVC_PH={'AI Automation':'We get enquiries through Facebook and WhatsApp. We\u2019d like each new lead saved in our CRM and assigned to someone for follow-up.','AI Avatar Video Production':'We want our founder\u2019s avatar to present four short videos a month. We have scripts and can record a sample.','AI Commercial Ads':'We\u2019re launching a fragrance and need three vertical ads for Instagram. We have product photos and a launch date.','SEO & AI Search Visibility':'Here\u2019s our website. We want people searching for our service in Feni to find us on Google and in AI search results.','360\u00b0 Business Consultation':'We\u2019re launching a business and need help deciding what to tackle first across our website, content, ads, and follow-up.'};
+var SVC_OPTS=['Remodeler Booked Jobs Program ($1,997/mo)','AI Automation','AI Avatar Video Production','AI Commercial Ads','SEO & AI Search Visibility','Help me choose'];
+var SVC_PH={'AI Automation':'We get enquiries through Facebook and WhatsApp. We\u2019d like each new lead saved in our CRM and assigned to someone for follow-up.','AI Avatar Video Production':'We want our founder\u2019s avatar to present four short videos a month. We have scripts and can record a sample.','AI Commercial Ads':'We\u2019re launching a fragrance and need three vertical ads for Instagram. We have product photos and a launch date.','SEO & AI Search Visibility':'Here\u2019s our website. We want people searching for our service in Feni to find us on Google and in AI search results.','Remodeler Booked Jobs Program ($1,997/mo)':'We remodel kitchens and baths in Texas and want more booked estimates each month.'};
 var SVC_PH_DEFAULT='Tell us what you do, what you\u2019d like to change, and any deadline you have. A website or example link helps too.';
 function initSvc(R,S){var sel=R.querySelector('#c-svc'+S),ta=R.querySelector('#c-msg'+S);if(!sel)return;
   sel.innerHTML='<option value="" selected>Choose a service</option>'+SVC_OPTS.map(function(o){return '<option value="'+o.replace(/&/g,'&amp;')+'">'+o.replace(/&/g,'&amp;')+'</option>';}).join('');
@@ -433,7 +433,7 @@ function initSvc(R,S){var sel=R.querySelector('#c-svc'+S),ta=R.querySelector('#c
 initSvc(document,'');
 
 /* ---- contact form: country-code picker, "Help me choose" note, custom budget ---- */
-function initCC(R,S){
+function initCC(R,S,F){
   var CC=["AF|Afghanistan|93", "AX|Åland Islands|358", "AL|Albania|355", "DZ|Algeria|213", "AS|American Samoa|1684", "AD|Andorra|376", "AO|Angola|244", "AI|Anguilla|1264", "AG|Antigua & Barbuda|1268", "AR|Argentina|54", "AM|Armenia|374", "AW|Aruba|297", "AU|Australia|61", "AT|Austria|43", "AZ|Azerbaijan|994", "BS|Bahamas|1242", "BH|Bahrain|973", "BD|Bangladesh|880", "BB|Barbados|1246", "BY|Belarus|375", "BE|Belgium|32", "BZ|Belize|501", "BJ|Benin|229", "BM|Bermuda|1441", "BT|Bhutan|975", "BO|Bolivia|591", "BA|Bosnia & Herzegovina|387", "BW|Botswana|267", "BR|Brazil|55", "IO|British Indian Ocean Territory|246", "VG|British Virgin Islands|1284", "BN|Brunei|673", "BG|Bulgaria|359", "BF|Burkina Faso|226", "BI|Burundi|257", "KH|Cambodia|855", "CM|Cameroon|237", "CA|Canada|1", "CV|Cape Verde|238", "BQ|Caribbean Netherlands|599", "KY|Cayman Islands|1345", "CF|Central African Republic|236", "TD|Chad|235", "CL|Chile|56", "CN|China|86", "CX|Christmas Island|61", "CC|Cocos (Keeling) Islands|61", "CO|Colombia|57", "KM|Comoros|269", "CG|Congo|242", "CK|Cook Islands|682", "CR|Costa Rica|506", "CI|Côte d’Ivoire|225", "HR|Croatia|385", "CU|Cuba|53", "CW|Curaçao|599", "CY|Cyprus|357", "CZ|Czechia|420", "DK|Denmark|45", "DJ|Djibouti|253", "DM|Dominica|1767", "DO|Dominican Republic|1809", "CD|DR Congo|243", "EC|Ecuador|593", "EG|Egypt|20", "SV|El Salvador|503", "GQ|Equatorial Guinea|240", "ER|Eritrea|291", "EE|Estonia|372", "SZ|Eswatini|268", "ET|Ethiopia|251", "FK|Falkland Islands|500", "FO|Faroe Islands|298", "FJ|Fiji|679", "FI|Finland|358", "FR|France|33", "GF|French Guiana|594", "PF|French Polynesia|689", "GA|Gabon|241", "GM|Gambia|220", "GE|Georgia|995", "DE|Germany|49", "GH|Ghana|233", "GI|Gibraltar|350", "GR|Greece|30", "GL|Greenland|299", "GD|Grenada|1473", "GP|Guadeloupe|590", "GU|Guam|1671", "GT|Guatemala|502", "GG|Guernsey|44", "GN|Guinea|224", "GW|Guinea-Bissau|245", "GY|Guyana|592", "HT|Haiti|509", "HN|Honduras|504", "HK|Hong Kong|852", "HU|Hungary|36", "IS|Iceland|354", "IN|India|91", "ID|Indonesia|62", "IR|Iran|98", "IQ|Iraq|964", "IE|Ireland|353", "IM|Isle of Man|44", "IL|Israel|972", "IT|Italy|39", "JM|Jamaica|1876", "JP|Japan|81", "JE|Jersey|44", "JO|Jordan|962", "KZ|Kazakhstan|7", "KE|Kenya|254", "KI|Kiribati|686", "XK|Kosovo|383", "KW|Kuwait|965", "KG|Kyrgyzstan|996", "LA|Laos|856", "LV|Latvia|371", "LB|Lebanon|961", "LS|Lesotho|266", "LR|Liberia|231", "LY|Libya|218", "LI|Liechtenstein|423", "LT|Lithuania|370", "LU|Luxembourg|352", "MO|Macao|853", "MG|Madagascar|261", "MW|Malawi|265", "MY|Malaysia|60", "MV|Maldives|960", "ML|Mali|223", "MT|Malta|356", "MH|Marshall Islands|692", "MQ|Martinique|596", "MR|Mauritania|222", "MU|Mauritius|230", "YT|Mayotte|262", "MX|Mexico|52", "FM|Micronesia|691", "MD|Moldova|373", "MC|Monaco|377", "MN|Mongolia|976", "ME|Montenegro|382", "MS|Montserrat|1664", "MA|Morocco|212", "MZ|Mozambique|258", "MM|Myanmar|95", "NA|Namibia|264", "NR|Nauru|674", "NP|Nepal|977", "NL|Netherlands|31", "NC|New Caledonia|687", "NZ|New Zealand|64", "NI|Nicaragua|505", "NE|Niger|227", "NG|Nigeria|234", "NU|Niue|683", "NF|Norfolk Island|672", "KP|North Korea|850", "MK|North Macedonia|389", "MP|Northern Mariana Islands|1670", "NO|Norway|47", "OM|Oman|968", "PK|Pakistan|92", "PW|Palau|680", "PS|Palestine|970", "PA|Panama|507", "PG|Papua New Guinea|675", "PY|Paraguay|595", "PE|Peru|51", "PH|Philippines|63", "PL|Poland|48", "PT|Portugal|351", "PR|Puerto Rico|1787", "QA|Qatar|974", "RE|Réunion|262", "RO|Romania|40", "RU|Russia|7", "RW|Rwanda|250", "BL|Saint Barthélemy|590", "WS|Samoa|685", "SM|San Marino|378", "SA|Saudi Arabia|966", "SN|Senegal|221", "RS|Serbia|381", "SC|Seychelles|248", "SL|Sierra Leone|232", "SG|Singapore|65", "SX|Sint Maarten|1721", "SK|Slovakia|421", "SI|Slovenia|386", "SB|Solomon Islands|677", "SO|Somalia|252", "ZA|South Africa|27", "KR|South Korea|82", "SS|South Sudan|211", "ES|Spain|34", "LK|Sri Lanka|94", "SH|St. Helena|290", "KN|St. Kitts & Nevis|1869", "LC|St. Lucia|1758", "MF|St. Martin|590", "PM|St. Pierre & Miquelon|508", "VC|St. Vincent & Grenadines|1784", "SD|Sudan|249", "SR|Suriname|597", "SJ|Svalbard & Jan Mayen|47", "SE|Sweden|46", "CH|Switzerland|41", "SY|Syria|963", "ST|São Tomé & Príncipe|239", "TW|Taiwan|886", "TJ|Tajikistan|992", "TZ|Tanzania|255", "TH|Thailand|66", "TL|Timor-Leste|670", "TG|Togo|228", "TK|Tokelau|690", "TO|Tonga|676", "TT|Trinidad & Tobago|1868", "TN|Tunisia|216", "TR|Türkiye|90", "TM|Turkmenistan|993", "TC|Turks & Caicos Islands|1649", "TV|Tuvalu|688", "VI|U.S. Virgin Islands|1340", "UG|Uganda|256", "UA|Ukraine|380", "AE|United Arab Emirates|971", "GB|United Kingdom|44", "US|United States|1", "UY|Uruguay|598", "UZ|Uzbekistan|998", "VU|Vanuatu|678", "VA|Vatican City|39", "VE|Venezuela|58", "VN|Vietnam|84", "WF|Wallis & Futuna|681", "EH|Western Sahara|212", "YE|Yemen|967", "ZM|Zambia|260", "ZW|Zimbabwe|263"].map(function(r,i){var a=r.split('|');return {i:i,iso:a[0],n:a[1],d:a[2]};});
   var btn=R.querySelector('#ccBtn'+S);if(!btn)return;
   var pop=R.querySelector('#ccPop'+S),list=R.querySelector('#ccList'+S),q=R.querySelector('#ccSearch'+S),fl=R.querySelector('#ccFlag'+S),dl=R.querySelector('#ccDial'+S),hv=R.querySelector('#ccDialVal'+S),phone=R.querySelector('#c-phone'+S);
@@ -454,15 +454,15 @@ function initCC(R,S){
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!pop.hidden)close(true);});
   document.addEventListener('click',function(e){if(!pop.hidden&&!e.target.closest('#phoneBox'+S))close(false);});
   /* default country: Bangladesh time zone, else the browser's region, else Bangladesh */
-  var iso='BD';try{var tz=Intl.DateTimeFormat().resolvedOptions().timeZone;if(tz!=='Asia/Dhaka'){var m=(navigator.language||'').match(/[-_]([A-Za-z]{2})$/);if(m)iso=m[1].toUpperCase();}}catch(er){}
-  var def=CC.filter(function(c){return c.iso===iso;})[0]||CC.filter(function(c){return c.iso==='BD';})[0];pick(def);
+  var iso='US';try{var tz=Intl.DateTimeFormat().resolvedOptions().timeZone;if(tz==='Asia/Dhaka')iso='BD';else{var m=(navigator.language||'').match(/[-_]([A-Za-z]{2})$/);if(m)iso=m[1].toUpperCase();}}catch(er){}if(F)iso=F;
+  var def=CC.filter(function(c){return c.iso===iso;})[0]||CC.filter(function(c){return c.iso==='US';})[0];pick(def);
   ((R.id==='ccForm'+S)?R:R.querySelector('#ccForm'+S)).addEventListener('reset',function(){setTimeout(function(){pick(def);if(nb)nb.hidden=true;if(cb)cb.hidden=true;},0);});
   /* "Help me choose": ask what service they think they need */
   var sel=R.querySelector('#c-svc'+S),nb=R.querySelector('#svcNoteBox'+S);
   if(sel&&nb)sel.addEventListener('change',function(){nb.hidden=sel.value!=='Help me choose';});
   /* budget: custom amount field */
   var cb=R.querySelector('#bCustom'+S),ca=R.querySelector('#c-bamt'+S);
-  [].slice.call(R.querySelectorAll('#bchips'+S+' input')).forEach(function(r){r.addEventListener('change',function(){var on=r.checked&&r.value==='Custom amount';if(r.checked){cb.hidden=!on;if(on)setTimeout(function(){ca.focus({preventScroll:true});},0);}});});
+  [].slice.call(R.querySelectorAll('#bchips'+S+' input')).forEach(function(r){r.addEventListener('change',function(){var on=r.checked&&r.value==='Custom amount';if(r.checked&&cb){cb.hidden=!on;if(on&&ca)setTimeout(function(){ca.focus({preventScroll:true});},0);}});});
 }
 initCC(document,'');
 
@@ -1439,7 +1439,7 @@ $$('[data-form]').forEach(function(form){
     var num=g('phone'),phone=num?(num.charAt(0)==='+'?num:'+'+g('dial')+' '+num.replace(/^0+/,'')):'';
     var budget=g('budget')==='Custom amount'?'Custom: $'+g('budget_custom').replace(/^\$/,''):g('budget');
     var ep=form.getAttribute('data-endpoint')||'';
-    var payload={name:g('name'),phone:phone,email:g('email'),service:g('service'),serviceNote:g('svcnote'),budget:budget,message:g('msg'),page:location.pathname};
+    var payload={name:g('name'),phone:phone,email:g('email'),service:g('service'),serviceNote:g('svcnote'),budget:budget,message:g('msg'),sms_transactional_consent:!!(form.elements.sms_tx&&form.elements.sms_tx.checked),sms_marketing_consent:!!(form.elements.sms_mkt&&form.elements.sms_mkt.checked),page:location.pathname};
     var sb=$('button[type=submit]',form);if(sb)sb.disabled=true;
     st.className='status';st.textContent='Sending...';
     fetch(ep,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
@@ -1449,6 +1449,47 @@ $$('[data-form]').forEach(function(form){
   });
 });
 
+
+/* ================= REMODELER PAGE: lead form, booking buttons, sticky bar ================= */
+var BOOKING_URL=''; /* paste the Calendly / GoHighLevel link here. While it is empty, every booking button scrolls to the form. */
+(function(){
+  if(/^https:\/\//.test(BOOKING_URL))$$('[data-booking]').forEach(function(a){a.href=BOOKING_URL;a.target='_blank';a.rel='noopener';});
+  var lf=document.getElementById('ccFormL');
+  if(lf){
+    initCC(lf,'L','US');
+    var st=$('.status',lf);
+    lf.addEventListener('submit',function(e){
+      e.preventDefault();
+      var g=function(n){var el=lf.elements[n];return el?el.value.trim():'';};
+      $$('.field',lf).forEach(function(f){f.classList.remove('err');});
+      function bad(n,msg){var el=lf.elements[n];if(el){var f=el.closest?el.closest('.field'):null;if(f)f.classList.add('err');el.focus();}st.className='status bad';st.textContent=msg;}
+      if(!g('name'))return bad('name','Please add your name.');
+      if(!g('business'))return bad('business','Please add your business name.');
+      if(g('phone').replace(/\D/g,'').length<6)return bad('phone','Please add a mobile number we can reach.');
+      if(!g('email'))return bad('email','Please add your email.');
+      if(!/^\S+@\S+\.\S+$/.test(g('email')))return bad('email','That email address looks incomplete.');
+      if(!g('city'))return bad('city','Please tell us which city you serve.');
+      var num=g('phone'),phone=num.charAt(0)==='+'?num:'+'+g('dial')+' '+num.replace(/^0+/,'');
+      var tx=lf.elements.sms_tx,mk=lf.elements.sms_mkt;
+      function lab(c){return c&&c.checked?(c.closest('label')?c.closest('label').textContent.replace(/\s+/g,' ').trim():''):'';}
+      var payload={form:'remodeler-lead',name:g('name'),business:g('business'),phone:phone,email:g('email'),city:g('city'),capacity:g('capacity'),
+        sms_transactional_consent:!!(tx&&tx.checked),sms_transactional_consent_text:lab(tx),sms_marketing_consent:!!(mk&&mk.checked),sms_marketing_consent_text:lab(mk),
+        page:location.pathname,submitted_at:new Date().toISOString()};
+      var sb=$('button[type=submit]',lf);if(sb)sb.disabled=true;
+      st.className='status';st.textContent='Sending...';
+      fetch(lf.getAttribute('data-endpoint')||'',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)})
+        .then(function(r){if(!r.ok)throw new Error('bad status');st.className='status ok';st.textContent='Thank you. We received your details and will contact you shortly to confirm your call.';lf.reset();})
+        .catch(function(){st.className='status bad';st.textContent='Sorry, we could not send your request. Please try again in a moment.';})
+        .then(function(){if(sb)sb.disabled=false;});
+    });
+  }
+  var sk=document.getElementById('rmSticky'),fs=document.getElementById('lead-form');
+  if(sk&&fs&&'IntersectionObserver' in window){new IntersectionObserver(function(en){sk.classList.toggle('off',en[0].isIntersecting);},{threshold:.2}).observe(fs);}
+})();
+
+
+/* contact placeholders: fill CONTACT.email / CONTACT.phone above and every [data-contact] placeholder becomes a real link */
+$$('[data-contact]').forEach(function(el){var k=el.getAttribute('data-contact'),v=CONTACT[k];if(!v)return;var a=document.createElement('a');a.className='g';a.href=k==='email'?'mailto:'+v:'tel:'+v.replace(/[^\d+]/g,'');a.textContent=v;el.parentNode.replaceChild(a,el);});
 /* WhatsApp quick buttons */
 (function(){var n=(CONTACT.whatsapp||'').replace(/\D/g,'');if(!n)return;
   document.querySelectorAll('[data-wa]').forEach(function(a){a.href='https://wa.me/'+n+'?text='+encodeURIComponent(a.getAttribute('data-wa-text')||'');a.hidden=false;});})();
@@ -1457,8 +1498,6 @@ $$('[data-form]').forEach(function(form){
   var d=$('#ccDirect');
   if(d){var h='';
     if(CONTACT.whatsapp)h+='<a href="https://wa.me/'+CONTACT.whatsapp.replace(/\D/g,'')+'" target="_blank" rel="noopener">WhatsApp</a>';
-    if(CONTACT.phone)h+='<a href="tel:'+CONTACT.phone.replace(/[^\d+]/g,'')+'">'+CONTACT.phone+'</a>';
-    if(CONTACT.email)h+='<a href="mailto:'+CONTACT.email+'">'+CONTACT.email+'</a>';
     if(h){d.innerHTML=h;d.hidden=false;var dh=$('#ccDirectH');if(dh){dh.innerHTML=h;dh.hidden=false;}}
   }
   var items=$$('.faq-i');

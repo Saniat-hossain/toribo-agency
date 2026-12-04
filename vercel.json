@@ -6,6 +6,10 @@
   "outputDirectory": "dist",
   "cleanUrls": false,
   "trailingSlash": true,
+  "redirects": [
+    { "source": "/services/business-consultation", "destination": "/remodelers/", "permanent": true },
+    { "source": "/services/business-consultation/", "destination": "/remodelers/", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",

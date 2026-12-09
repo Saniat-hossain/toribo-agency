@@ -1,0 +1,6 @@
+# Cloudflare Pages redirects. Vercel reads vercel.json instead; the two
+# files are ignored by the other host, so both can sit in the repo.
+# The Remodelers offer page was live for a day and then withdrawn.
+# Temporary on purpose: the offer may come back.
+/remodelers     /services/business-consultation/   302
+/remodelers/    /services/business-consultation/   302

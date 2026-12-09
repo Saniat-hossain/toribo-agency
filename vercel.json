@@ -4,12 +4,11 @@
   "buildCommand": "",
   "installCommand": "",
   "outputDirectory": "dist",
-  "trailingSlash": true,
-  "redirects": [
+  "routes": [
     {
-      "source": "/:path*",
-      "destination": "https://enterbreak.com/:path*",
-      "permanent": true
+      "src": "/(.*)",
+      "status": 301,
+      "headers": { "Location": "https://enterbreak.com/$1" }
     }
   ]
 }

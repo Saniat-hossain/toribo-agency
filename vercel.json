@@ -4,64 +4,12 @@
   "buildCommand": "",
   "installCommand": "",
   "outputDirectory": "dist",
-  "cleanUrls": false,
   "trailingSlash": true,
   "redirects": [
     {
-      "source": "/remodelers",
-      "destination": "/services/business-consultation/",
-      "permanent": false
-    },
-    {
-      "source": "/remodelers/",
-      "destination": "/services/business-consultation/",
-      "permanent": false
-    }
-  ],
-  "headers": [
-    {
-      "source": "/assets/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=86400, must-revalidate"
-        }
-      ]
-    },
-    {
-      "source": "/assets/css/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/assets/js/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    },
-    {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "X-Content-Type-Options",
-          "value": "nosniff"
-        },
-        {
-          "key": "Referrer-Policy",
-          "value": "strict-origin-when-cross-origin"
-        },
-        {
-          "key": "X-Frame-Options",
-          "value": "SAMEORIGIN"
-        }
-      ]
+      "source": "/:path*",
+      "destination": "https://enterbreak.com/:path*",
+      "permanent": true
     }
   ]
 }
